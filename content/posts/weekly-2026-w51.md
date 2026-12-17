@@ -17,7 +17,7 @@ image: ""
 | --- | --- | --- |
 | [zhinjs/zhin](https://github.com/zhinjs/zhin) | 410 | 消息回应、适配器工作台统一、打包瘦身、AI 模块升级 |
 | [zhinjs/console](https://github.com/zhinjs/console) | 100 | QQ 风格聊天界面、导航与设置重做 |
-| icqqjs 私有仓库（4 个） | 62 | 持续维护（私有，仅统计） |
+| icqqjs 私有仓库（3 个） | 62 | 持续维护（私有，仅统计） |
 
 ## Zhin：机器人框架
 
@@ -62,7 +62,7 @@ image: ""
 
 ## icqqjs
 
-icqqjs 下的 icqq、qqsign、icqq-py 等仓库是私有的，这里只做概括：本周 4 个仓库共 62 次提交。
+icqqjs 下的 icqq、qqsign、icqq-py 等仓库是私有的，这里只做概括：本周 3 个仓库共 62 次提交。
 
 ---
 
