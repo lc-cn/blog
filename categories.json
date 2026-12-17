@@ -31,25 +31,15 @@
       "children": []
     },
     {
-      "id": "weekly",
-      "name": "周报",
-      "slug": "weekly",
-      "icon": "🗓️",
-      "color": "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-200 dark:border-emerald-800",
-      "description": "每周开源项目与开发进度汇总",
-      "order": 4,
-      "children": []
-    },
-    {
       "id": "notes",
       "name": "随笔",
       "slug": "notes",
       "icon": "📝",
       "color": "bg-gray-500/10 text-gray-600 dark:text-gray-400 border-gray-200 dark:border-gray-800",
       "description": "杂谈与随手记录",
-      "order": 5,
+      "order": 4,
       "children": []
     }
   ],
-  "lastModified": "2026-12-17T08:00:00.000Z"
+  "lastModified": "2026-11-12T02:30:00.000Z"
 }
